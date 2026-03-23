@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background: #0f172a;
+    color: white;
+  }
+  
+  /* NAVBAR */
+  header {
+    position: sticky;
+    top: 0;
+    background: #020617;
+    padding: 15px 50px;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    color: #38bdf8;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  nav ul li a:hover {
+    color: #38bdf8;
+  }
+  
+  /* ABOUT SECTION */
+  .about-section {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: fadeIn 1s ease-in;
+  }
+  
+  .about-section h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+  
+  .about-section p {
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  /* PROJECT SECTION */
+.project-section {
+    min-height: 90vh;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+  }
+  
+  .card {
+    background: #1e293b;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+    background: #334155;
+  }
+
+  /* CONTACT FORM FIX */
+form {
+    display: flex;
+    flex-direction: column;   /* sab niche aayega */
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+  }
+  
+  form input,
+  form textarea {
+    width: 300px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+  }
+  
+  form textarea {
+    height: 100px;
+    resize: none;
+  }
+  
+  form button {
+    width: 150px;
+    padding: 10px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  form button:hover {
+    background: white;
+  }
+  
+  /* SKILLS */
+  .skills span {
+    background: #38bdf8;
+    color: black;
+    padding: 8px 15px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 20px;
+    transition: 0.3s;
+  }
+  
+  .skills span:hover {
+    background: white;
+  }
+  
+  /* ANIMATION */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
